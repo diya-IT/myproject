@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Text Editor</title>
+    <script src="obj.js"></script>
+</head>
+
+<body>
+    <h1>Text Editor</h1>
+    <button id="Bold" onclick="Bold()">Bold</button>
+    <button id="UpperCase" onclick="UpperCase()">UpperCase</button>
+    <button id="lowerCase" onclick="lowerCase()">LowerCase</button>
+    <button id="Clear" onclick="Clear()">Clear</button>
+    <textarea text="" id="text" >Hello guys</textarea>
+    <script>
+         const value1 = document.getElementById("text").value;
+         function Bold(){
+        document.getElementById("text").style.fontWeight = "bold";
+         }
+         function UpperCase(){
+         document.getElementById("text").style.textTransform = "uppercase";
+         }
+         function lowerCase(){
+               document.getElementById("text").style.textTransform = "lowercase";
+         }
+         function Clear(){
+               document.getElementById("text").value = '';
+         }
+    </script>
+</body>
+</html>

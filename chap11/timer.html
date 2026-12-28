@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Timer</title>
+     <script src="ch.js"></script>
+</head>
+<body>
+    <div>
+    <h1 id="timer">00:00:00</h1>
+    <h1 id="date"></h1>
+    </div>
+<script>
+     function updateClock(){
+         const now  = new Date();
+      //now has come 
+        hours = now.getHours();
+        minutes = now.getMinutes();
+        seconds = now.getSeconds();
+        document.getElementById("timer").textContent = `${hours}:${minutes}:${seconds}`;
+       const options = {
+          weekday: "long",
+            year: "numeric",
+            month: "long",
+             day: "numeric",
+           };
+           const time = now.toLocaleDateString("de-DE",options);
+           const value = ` THis is ${time}`;
+           console.log(value);
+           document.getElementById("date").textContent= value;
+     }
+     setInterval(updateClock,1000);
+     updateClock();
+
+function hello(){
+      console.log("hey ! diyuuu ❤️")
+}
+     for(let i=0;i<5;i++){
+         setTimeout(hello,1000*i);
+      }
+      hello();
+     
+</script>
+</body>
+</html>
